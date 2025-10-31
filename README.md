@@ -2,6 +2,8 @@
 
 A React dashboard for the FireFly Automatix coding challenge that shows real-time MQTT data. Built with modern web technologies.
 
+![Preview](./public/screenshot.png)
+
 ## What it does
 
 This dashboard connects to an MQTT broker and displays:
